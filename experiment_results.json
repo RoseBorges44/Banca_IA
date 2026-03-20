@@ -1,0 +1,133 @@
+{
+  "experimento": {
+    "modelo": "gemini-2.5-flash",
+    "exemplos_fewshot": [
+      "2129-079-02-07.png",
+      "1128-023-03-05.png",
+      "7621-077-04-08.png"
+    ],
+    "imagens_teste": [
+      "2609-026-01-06.png",
+      "0516-016-04-05.png",
+      "7863-039-03-01.png",
+      "3667-037-04-05.png",
+      "1128-023-04-07.png"
+    ],
+    "total_chamadas": 15
+  },
+  "resultados": {
+    "zero-shot": [
+      {
+        "arquivo": "2609-026-01-06.png",
+        "cer": 0.0789,
+        "transcricao": "lação da massa usuário, controle comportamental e diminuição da violência.",
+        "gt": "lação da massa usuária, controle comportamental e disseminação da violência."
+      },
+      {
+        "arquivo": "0516-016-04-05.png",
+        "cer": 0.1,
+        "transcricao": "como a importância do conhecimento prévio do parceiro sexual e o uso de preservativos - imprescindíveis",
+        "gt": "como a importância do conhecimento prévio do parceiro sexual e o uso de preservativos - imposibilita"
+      },
+      {
+        "arquivo": "7863-039-03-01.png",
+        "cer": 0.1474,
+        "transcricao": "Outros sim, é preciso reconhecer que, apesar da atitude generalizada como a criação do Centro",
+        "gt": "Outrossim, é preciso reconhecer que apesar de atitudes governamentais como a criação do \"Centro"
+      },
+      {
+        "arquivo": "3667-037-04-05.png",
+        "cer": 0.1132,
+        "transcricao": "lãs as plantas e consequentemente a saúde humana.",
+        "gt": "(às) as plantações e consequentemente a saúde humana."
+      },
+      {
+        "arquivo": "1128-023-04-07.png",
+        "cer": 0.0755,
+        "transcricao": "seja implícito ou explícito o racismo está presente",
+        "gt": "sendo implícito ou explícito o racismo está presente."
+      }
+    ],
+    "one-shot": [
+      {
+        "arquivo": "2609-026-01-06.png",
+        "cer": 0.0921,
+        "transcricao": "lização da massa usuária, controle comportamental e diminuição da violência.",
+        "gt": "lação da massa usuária, controle comportamental e disseminação da violência."
+      },
+      {
+        "arquivo": "0516-016-04-05.png",
+        "cer": 0.09,
+        "transcricao": "como a importância do conhecimento prévio do parceiro sexual e o uso de preservativos importante",
+        "gt": "como a importância do conhecimento prévio do parceiro sexual e o uso de preservativos - imposibilita"
+      },
+      {
+        "arquivo": "7863-039-03-01.png",
+        "cer": 0.1684,
+        "transcricao": "Outrossim, é preciso reconhecer que apesar de atitudes preconceituosas como a criação da Central",
+        "gt": "Outrossim, é preciso reconhecer que apesar de atitudes governamentais como a criação do \"Centro"
+      },
+      {
+        "arquivo": "3667-037-04-05.png",
+        "cer": 0.1321,
+        "transcricao": "tês as plantas e, consequentemente a saúde humana.",
+        "gt": "(às) as plantações e consequentemente a saúde humana."
+      },
+      {
+        "arquivo": "1128-023-04-07.png",
+        "cer": 0.0566,
+        "transcricao": "sendo implícita ou explícita o racismo está presente",
+        "gt": "sendo implícito ou explícito o racismo está presente."
+      }
+    ],
+    "few-shot": [
+      {
+        "arquivo": "2609-026-01-06.png",
+        "cer": 0.0921,
+        "transcricao": "lação da nossa usuária, controle comportamental e diminuição da violência.",
+        "gt": "lação da massa usuária, controle comportamental e disseminação da violência."
+      },
+      {
+        "arquivo": "0516-016-04-05.png",
+        "cer": 0.09,
+        "transcricao": "como a importância do conhecimento prévio do parceiro sexual e o uso de preservativos é impenis",
+        "gt": "como a importância do conhecimento prévio do parceiro sexual e o uso de preservativos - imposibilita"
+      },
+      {
+        "arquivo": "7863-039-03-01.png",
+        "cer": 0.1684,
+        "transcricao": "Outrossim, é preciso reconhecer que, apesar da atitude generalizada, como a criação da Centra",
+        "gt": "Outrossim, é preciso reconhecer que apesar de atitudes governamentais como a criação do \"Centro"
+      },
+      {
+        "arquivo": "3667-037-04-05.png",
+        "cer": 0.1321,
+        "transcricao": "tão as plantas e consequentemente a saúde humana.",
+        "gt": "(às) as plantações e consequentemente a saúde humana."
+      },
+      {
+        "arquivo": "1128-023-04-07.png",
+        "cer": 0.0189,
+        "transcricao": "sendo implícito ou explícito o racismo está presente",
+        "gt": "sendo implícito ou explícito o racismo está presente."
+      }
+    ]
+  },
+  "tabela_comparativa": {
+    "zero-shot": {
+      "media_cer": 0.103,
+      "melhor_cer": 0.0755,
+      "pior_cer": 0.1474
+    },
+    "one-shot": {
+      "media_cer": 0.1078,
+      "melhor_cer": 0.0566,
+      "pior_cer": 0.1684
+    },
+    "few-shot": {
+      "media_cer": 0.1003,
+      "melhor_cer": 0.0189,
+      "pior_cer": 0.1684
+    }
+  }
+}

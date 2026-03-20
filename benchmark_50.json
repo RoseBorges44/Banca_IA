@@ -1,0 +1,463 @@
+{
+  "resumo": {
+    "total_processadas": 50,
+    "total_sucesso": 50,
+    "total_erros": 0,
+    "media_cer": 0.3992,
+    "media_wer": 0.6759,
+    "melhor_cer": 0.0263,
+    "pior_cer": 1.4457
+  },
+  "resultados": [
+    {
+      "arquivo": "0228-020-03-03.png",
+      "status": "ok",
+      "cer": 1.1238,
+      "wer": 1.3684,
+      "tempo_s": 9.7,
+      "transcricao_trecho": "da Cultura do Jovem e a entrena que cada individuo possuia e a diversas atividades no decorrer do anos.\nTornando o ensino mais acessível e inclusivo para todos os indivíduos.",
+      "gt_trecho": "de Carolina de Jesus, a autora que criou seu filhos em meio a diversas necessidades na favela do Canindé,"
+    },
+    {
+      "arquivo": "0516-016-04-05.png",
+      "status": "ok",
+      "cer": 0.07,
+      "wer": 0.375,
+      "tempo_s": 2.79,
+      "transcricao_trecho": "como a importancia do conhecimento previo da parceria sexual e o uso de preservativos -imposibilita",
+      "gt_trecho": "como a importância do conhecimento prévio do parceiro sexual e o uso de preservativos - imposibilita"
+    },
+    {
+      "arquivo": "0520-020-03-05.png",
+      "status": "ok",
+      "cer": 0.6,
+      "wer": 0.7619,
+      "tempo_s": 2.95,
+      "transcricao_trecho": "muita lingua e a familia não conhece o que se subistentam, pode não porvê a lingua de seus filhos.",
+      "gt_trecho": "mente ligados a \"Era Digital\", não acreditam no risco a que se submetem quando não previnem a doença. O filósofo francês"
+    },
+    {
+      "arquivo": "0555-002-03-03.png",
+      "status": "ok",
+      "cer": 0.2782,
+      "wer": 0.3182,
+      "tempo_s": 4.14,
+      "transcricao_trecho": "que pode ser percebido na falta de aulas que destacam a importancia e os perigos dessas ferramentas. E na correcção de pro-",
+      "gt_trecho": "que pode ser percebido na falta de aulas que esclareçam a importâncias e os perigos desses transtornos e na carência de profissionais"
+    },
+    {
+      "arquivo": "0560-007-01-04.png",
+      "status": "ok",
+      "cer": 0.2093,
+      "wer": 0.381,
+      "tempo_s": 6.56,
+      "transcricao_trecho": "Molestias no estigma associado ás doenças mentais na sociedade. De fato, é imprecionistivel a opinião de novos paradigma para que Tão",
+      "gt_trecho": "alheia ao estigma associado às doenças mentais na sociedade. De fato, é imprescindível a apuração de novos paradigmas no que Tan-"
+    },
+    {
+      "arquivo": "0959-044-01-07.png",
+      "status": "ok",
+      "cer": 0.2105,
+      "wer": 0.375,
+      "tempo_s": 3.25,
+      "transcricao_trecho": "da falta de informações que dificulta a compreensão do problema. Logo, é necess-",
+      "gt_trecho": "da falta de informação, o que dificulta a compreensão e discusão desse problema. Logo, é neces-"
+    },
+    {
+      "arquivo": "0992-018-02-02.png",
+      "status": "ok",
+      "cer": 1.125,
+      "wer": 1.6429,
+      "tempo_s": 6.1,
+      "transcricao_trecho": "uma, a Revolução Federal, com o Brasil, principalmente a partir de 1964, não apenas de aspectos politicos ou economicos, mas tambem de outros como a cultura.",
+      "gt_trecho": "me a Constituição Federal. Porém, no Brasil, existem estigmas sociais que dificultam a aplicação"
+    },
+    {
+      "arquivo": "0993-019-02-08.png",
+      "status": "ok",
+      "cer": 0.2222,
+      "wer": 0.5,
+      "tempo_s": 63.2,
+      "transcricao_trecho": "diferem da maioria rica das cidades.",
+      "gt_trecho": "bairros de maioria rica nas cidades."
+    },
+    {
+      "arquivo": "1491-036-03-01.png",
+      "status": "ok",
+      "cer": 0.5385,
+      "wer": 0.9167,
+      "tempo_s": 186.7,
+      "transcricao_trecho": "Ademais não há que outra distinção? Benebe obsurda, se observamos na estutura -",
+      "gt_trecho": "Ademais, nota-se que outra destacável benesse associada ao cinema corresponde ao entreteni-"
+    },
+    {
+      "arquivo": "1630-019-02-06.png",
+      "status": "ok",
+      "cer": 0.215,
+      "wer": 0.375,
+      "tempo_s": 6.77,
+      "transcricao_trecho": "desses indivíduos da compreenderem seus sentimentos, o que é considerado para a normalidade da OMS Longa-",
+      "gt_trecho": "desses indivíduos de compreenderem seus sentimentos, o que é comprovado pelo alarmante dado da OMS (Organi-"
+    },
+    {
+      "arquivo": "2121-071-03-03.png",
+      "status": "ok",
+      "cer": 0.6356,
+      "wer": 0.8125,
+      "tempo_s": 186.4,
+      "transcricao_trecho": "Sua inicial das poluições de produção residencial e industrial são todos mediados de Tecnologia apropri",
+      "gt_trecho": "brio emocional aos personagens de produções de entretenimento e escondem os índices acentuados de transtornos psicoló-"
+    },
+    {
+      "arquivo": "2245-045-03-07.png",
+      "status": "ok",
+      "cer": 0.2091,
+      "wer": 0.5625,
+      "tempo_s": 7.03,
+      "transcricao_trecho": "Além do sofrimento e preção psicologica inerente á situação, a continuidade do sofrimento também comprome",
+      "gt_trecho": "além do aumento da pressão psicológica inerente à situação, a continuidade do tratamento também fica comprome-"
+    },
+    {
+      "arquivo": "2323-030-05-05.png",
+      "status": "ok",
+      "cer": 0.1842,
+      "wer": 0.2857,
+      "tempo_s": 4.49,
+      "transcricao_trecho": "Levantem maninhas de venda. A partir disso, é possível afirmar que a opção é",
+      "gt_trecho": "levantam moinhos de vento. A partir disso, é possível perceber que a opção é"
+    },
+    {
+      "arquivo": "2605-022-01-02.png",
+      "status": "ok",
+      "cer": 0.3846,
+      "wer": 0.7143,
+      "tempo_s": 4.18,
+      "transcricao_trecho": "pendem de união de muitos cidadãos, os intrates que os assediam na século XVII. Posteriormente,",
+      "gt_trecho": "por denunciar, de maneira ácida, os entraves que o assolaram no século XVII. Possivelmente,"
+    },
+    {
+      "arquivo": "2608-025-04-01.png",
+      "status": "ok",
+      "cer": 0.1667,
+      "wer": 0.5714,
+      "tempo_s": 10.82,
+      "transcricao_trecho": "Portanto um ser no seno ideal a existência dos \"simplesta\", a realidade é outra e muito",
+      "gt_trecho": "Portanto, mesmo sendo ideal a existência do \"Emplasto\", a realidade é outra e muitos"
+    },
+    {
+      "arquivo": "2609-026-01-06.png",
+      "status": "ok",
+      "cer": 0.0263,
+      "wer": 0.1,
+      "tempo_s": 3.14,
+      "transcricao_trecho": "lação da nossa usuária, controle comportamental e disseminação da violência.",
+      "gt_trecho": "lação da massa usuária, controle comportamental e disseminação da violência."
+    },
+    {
+      "arquivo": "3667-037-04-05.png",
+      "status": "ok",
+      "cer": 0.0943,
+      "wer": 0.375,
+      "tempo_s": 6.64,
+      "transcricao_trecho": "lás as plantações e consequentimente a Saúde humana.",
+      "gt_trecho": "(às) as plantações e consequentemente a saúde humana."
+    },
+    {
+      "arquivo": "3672-042-05-01.png",
+      "status": "ok",
+      "cer": 0.191,
+      "wer": 0.5294,
+      "tempo_s": 6.22,
+      "transcricao_trecho": "Já dizia Karl Marx, a filosofia do século XIX, para a Estado, Cuma ideologia que busca semente",
+      "gt_trecho": "Já dizia Karl Marx, filósofo do século XIX, que o Estado é uma ideologia que visa somente"
+    },
+    {
+      "arquivo": "4293-006-05-03.png",
+      "status": "ok",
+      "cer": 0.34,
+      "wer": 0.6875,
+      "tempo_s": 8.01,
+      "transcricao_trecho": "ficio entre outras gades da Crise e a entendimento do atual complexo juridico presente nos países",
+      "gt_trecho": "Grécia antiga, séculos antes de Cristo e o entendimento do atual corpo jurídico presente nas princi-"
+    },
+    {
+      "arquivo": "4592-155-05-01.png",
+      "status": "ok",
+      "cer": 0.1828,
+      "wer": 0.3125,
+      "tempo_s": 3.72,
+      "transcricao_trecho": "Logo, concluí-se que o mundo encontra-se em desordem e em uma situação aponto desse,",
+      "gt_trecho": "Logo, conclui-se que o mundo encontra-se em desordem e em uma situação urgente. Assim, se faz"
+    },
+    {
+      "arquivo": "4604-167-03-01.png",
+      "status": "ok",
+      "cer": 0.6633,
+      "wer": 1.0,
+      "tempo_s": 5.53,
+      "transcricao_trecho": "Numa cidade, que provavelmente entrou no limbo da natureza dela mais intimo fragmento de acampamento",
+      "gt_trecho": "Nesse sentido, o funcionamento ordenado de natureza sofre abalos mais intensos por conta do acumu-"
+    },
+    {
+      "arquivo": "4610-173-03-01.png",
+      "status": "ok",
+      "cer": 0.4688,
+      "wer": 0.7273,
+      "tempo_s": 5.28,
+      "transcricao_trecho": "Em primeira plana, como forma o apologia de Zephyranthes com a mão",
+      "gt_trecho": "Em primeiro plano, como afirma o sociólogo Zygmunt Bauman, a mo-"
+    },
+    {
+      "arquivo": "4761-006-03-05.png",
+      "status": "ok",
+      "cer": 0.1579,
+      "wer": 0.4286,
+      "tempo_s": 3.22,
+      "transcricao_trecho": "ter apenas de um salário minimo mensal, rendimento insuficiente para quitar vencimentos, taxas de",
+      "gt_trecho": "bem menos de um salário mínimo mensal, rendimento insuficiente para quitar vencimentos como con"
+    },
+    {
+      "arquivo": "6144-015-03-05.png",
+      "status": "ok",
+      "cer": 0.4811,
+      "wer": 0.7368,
+      "tempo_s": 2.86,
+      "transcricao_trecho": "muito básico serve, para diminuir o processo de delinqüencia na periferia - o que talvez não resolva, a questão",
+      "gt_trecho": "reito básico serve para diminuir a presença do fenômeno da Mixofobia - pelos termos de Baumam, é a aversão"
+    },
+    {
+      "arquivo": "7052-015-04-07.png",
+      "status": "ok",
+      "cer": 0.5,
+      "wer": 0.8571,
+      "tempo_s": 3.95,
+      "transcricao_trecho": "als acosou de cultura no Brasil está ultimando bom tempo e devorou or lazer",
+      "gt_trecho": "do acesso ao cinema no Brasil será otimizada, bem como o direito ao lazer."
+    },
+    {
+      "arquivo": "7053-016-02-08.png",
+      "status": "ok",
+      "cer": 1.4457,
+      "wer": 1.6875,
+      "tempo_s": 6.13,
+      "transcricao_trecho": "Somos condenados a liberdade desde que nascemos, e ela é um paradoxo: somos livres para tomar nossas próprias decisões, mas também somos escravos das consequências dessas escolhas.",
+      "gt_trecho": "sumo cultural está vinculado ao poder de compra. À vista de tal problemática, é verificado o"
+    },
+    {
+      "arquivo": "7143-084-02-03.png",
+      "status": "ok",
+      "cer": 0.2195,
+      "wer": 0.4286,
+      "tempo_s": 7.08,
+      "transcricao_trecho": "das mere lógicas, o precário, ou até mesmo, incipiente sistema de redes de co-",
+      "gt_trecho": "so nessa logística, o precário, ou, até mesmo, inexistente sistema de redes de ci-"
+    },
+    {
+      "arquivo": "7271-073-01-05.png",
+      "status": "ok",
+      "cer": 0.5644,
+      "wer": 1.0,
+      "tempo_s": 9.46,
+      "transcricao_trecho": "Sem duvida é importante a saúde mental, pois ela promove relações saudáveis e a felicidade.",
+      "gt_trecho": "a devida importância à saúde mental e, com isso, os transtornos relacionados à ela são estamatizados."
+    },
+    {
+      "arquivo": "7272-074-04-06.png",
+      "status": "ok",
+      "cer": 0.6094,
+      "wer": 1.0,
+      "tempo_s": 5.6,
+      "transcricao_trecho": "muitas previlegios que geram o não multiplicar da psicologia e da propaganda, muito tornam-se outros grupos publicitários e outras mídias.",
+      "gt_trecho": "mentos psicológicos e para a contratação de psicólogos e de psiquiatras, mas também por realizar peças publicitárias sobre saúde"
+    },
+    {
+      "arquivo": "7287-089-01-02.png",
+      "status": "ok",
+      "cer": 0.3418,
+      "wer": 0.6667,
+      "tempo_s": 3.2,
+      "transcricao_trecho": "respeito e igualdade a todos quanto a li. Entretanto, uma sociedade humana,",
+      "gt_trecho": "propõe a igualdade de todos perante à lei. Entretanto, na sociedade brasileira,"
+    },
+    {
+      "arquivo": "7597-053-01-04.png",
+      "status": "ok",
+      "cer": 0.1802,
+      "wer": 0.3125,
+      "tempo_s": 4.48,
+      "transcricao_trecho": "Princips. deram fruto entretenimento quando novas pautas de reflexão. No entanto, embora já tenha sofrido grandes a-",
+      "gt_trecho": "pectadores tanto entretenimento quanto novas fontes de reflexão. No entanto, embora já tenha sofrido grandes a-"
+    },
+    {
+      "arquivo": "7621-077-04-08.png",
+      "status": "ok",
+      "cer": 0.1463,
+      "wer": 0.4286,
+      "tempo_s": 3.69,
+      "transcricao_trecho": "Contribuia para o avanço do grupo social?",
+      "gt_trecho": "contribuir para o avanço do corpo social."
+    },
+    {
+      "arquivo": "7863-039-03-01.png",
+      "status": "ok",
+      "cer": 0.0842,
+      "wer": 0.3571,
+      "tempo_s": 8.87,
+      "transcricao_trecho": "Outrosim, é preciso recomber que apesar da altitudes governamentais como a criação do Centro",
+      "gt_trecho": "Outrossim, é preciso reconhecer que apesar de atitudes governamentais como a criação do \"Centro"
+    },
+    {
+      "arquivo": "1001-027-01-06.png",
+      "status": "ok",
+      "cer": 0.2985,
+      "wer": 0.5833,
+      "tempo_s": 5.0,
+      "transcricao_trecho": "cimante de Organismo nesesario, por isso, medidas devem ser",
+      "gt_trecho": "cimento do lazer como necessário, e por isso, medidas devem ser to-"
+    },
+    {
+      "arquivo": "1128-023-03-05.png",
+      "status": "ok",
+      "cer": 0.1316,
+      "wer": 0.2143,
+      "tempo_s": 5.51,
+      "transcricao_trecho": "logo se vê alisamentos de cabelo e procedimentos para afinar o rosto uma lipo",
+      "gt_trecho": "logo se vê alisamentos de cabelo e procedimentos para afinar o nariz no topo"
+    },
+    {
+      "arquivo": "1128-023-04-07.png",
+      "status": "ok",
+      "cer": 0.0943,
+      "wer": 0.375,
+      "tempo_s": 4.72,
+      "transcricao_trecho": "sendo implicita ou explicita o racismo está presente",
+      "gt_trecho": "sendo implícito ou explícito o racismo está presente."
+    },
+    {
+      "arquivo": "1425-029-01-03.png",
+      "status": "ok",
+      "cer": 0.4533,
+      "wer": 0.7857,
+      "tempo_s": 3.43,
+      "transcricao_trecho": "e estabelecida com Saude Mental por sua ignorancia propia obcir-",
+      "gt_trecho": "e o Estado lidam com a Saúde mental, por vezes ignorando, por vezes discri-"
+    },
+    {
+      "arquivo": "1635-024-02-04.png",
+      "status": "ok",
+      "cer": 0.6875,
+      "wer": 0.9231,
+      "tempo_s": 5.48,
+      "transcricao_trecho": "múrica, que pudeprá a verdado em sus divides das curas. Tú dulcipo",
+      "gt_trecho": "próximas foi negligenciado e excluído em seus últimos anos de vida. Com @@???@@,"
+    },
+    {
+      "arquivo": "1728-017-01-04.png",
+      "status": "ok",
+      "cer": 0.5091,
+      "wer": 0.875,
+      "tempo_s": 5.99,
+      "transcricao_trecho": "pós, disso se voce quiser, uma divulgação quanto á liberdade dos meios de comunicação, porque",
+      "gt_trecho": "fato, observa-se, nesse quesito, uma elitização quanto à localidade das salas de cinema Brasileiras, fator que"
+    },
+    {
+      "arquivo": "2113-063-02-03.png",
+      "status": "ok",
+      "cer": 0.3778,
+      "wer": 0.6923,
+      "tempo_s": 4.79,
+      "transcricao_trecho": "onde pode-se que estas transações são ilegaes. Todavia, há um manuscrito muito antigo",
+      "gt_trecho": "saúde, sabe-se que esses transtornos são doenças. Todavia, há uma manutenção nesse estigma"
+    },
+    {
+      "arquivo": "2123-073-03-05.png",
+      "status": "ok",
+      "cer": 0.2987,
+      "wer": 0.6667,
+      "tempo_s": 3.6,
+      "transcricao_trecho": "dur, (implicação nacional dos Trabalhadores em Educação (CUT)), que temos 7%.",
+      "gt_trecho": "do a confederação Nacional dos Trabalhadores em Educação (2017), ao menos 71%"
+    },
+    {
+      "arquivo": "2129-079-02-07.png",
+      "status": "ok",
+      "cer": 0.1099,
+      "wer": 0.1429,
+      "tempo_s": 6.85,
+      "transcricao_trecho": "e respeito da importância da saúde mental. Como ilustração, há a normalização do desenvolvimento",
+      "gt_trecho": "a respeito da importância da saúde mental. Como ilustração, há a normalização do xingamento"
+    },
+    {
+      "arquivo": "8120-022-02-05.png",
+      "status": "ok",
+      "cer": 0.52,
+      "wer": 0.8571,
+      "tempo_s": 8.94,
+      "transcricao_trecho": "ambos conduzida de supervisão de diversas improvocadas aquela os brasilinos. Jamais condugida no convite",
+      "gt_trecho": "nhosa conduta de supervalorização do cinema importado frente ao brasileiro, bem traduzido no contra-"
+    },
+    {
+      "arquivo": "8124-026-01-03.png",
+      "status": "ok",
+      "cer": 0.563,
+      "wer": 0.9524,
+      "tempo_s": 11.22,
+      "transcricao_trecho": "Que a cima rotharia é reproduzida da impressão com o fio da ideia é o panorama presente no Salão de Parques",
+      "gt_trecho": "que o cinema representa a capacidade de transpor para a tela as ideias e os pensamentos presentes no intelecto das pes-"
+    },
+    {
+      "arquivo": "8190-040-03-03.png",
+      "status": "ok",
+      "cer": 0.699,
+      "wer": 1.0,
+      "tempo_s": 4.41,
+      "transcricao_trecho": "teve o resultado de uma temperatura iniciavelmente alta no qual houve a população de mais de quase 0 cinco graus",
+      "gt_trecho": "ciou a existência de um comportamento socialmente irreflexivo, o qual levaria a população a agir segun-"
+    },
+    {
+      "arquivo": "8459-053-03-01.png",
+      "status": "ok",
+      "cer": 0.3855,
+      "wer": 0.6923,
+      "tempo_s": 5.41,
+      "transcricao_trecho": "Ademais, não são tão impôrtates na historia da humanidade, os mesmos que permitem alguns.",
+      "gt_trecho": "Ademais, por muito tempo na história da humanidade, as pessoas que possuíram alguma"
+    },
+    {
+      "arquivo": "8475-069-02-05.png",
+      "status": "ok",
+      "cer": 0.4588,
+      "wer": 0.8462,
+      "tempo_s": 5.46,
+      "transcricao_trecho": "de consentimento de aluno, Assim, depende de um direito natural, no momento que indi-",
+      "gt_trecho": "do conhecimento do aluno. Assim, desprovido de informação sobre esse assunto, o indi-"
+    },
+    {
+      "arquivo": "8481-075-02-06.png",
+      "status": "ok",
+      "cer": 0.4483,
+      "wer": 0.9167,
+      "tempo_s": 8.38,
+      "transcricao_trecho": "meus modos nome cada distintas notas pacientes para exemplo nas dias atuais, dempe",
+      "gt_trecho": "métodos como choques elétricos nesses pacientes. Por extensão, nos dias atuais, doenças"
+    },
+    {
+      "arquivo": "8755-043-03-06.png",
+      "status": "ok",
+      "cer": 0.4634,
+      "wer": 0.75,
+      "tempo_s": 5.45,
+      "transcricao_trecho": "acende delicado único que tenta mudar a realidade basica não é atendida.",
+      "gt_trecho": "acessos deficitários aos tratamentos de saúde, a necessidade básica não é atendida"
+    },
+    {
+      "arquivo": "8904-031-01-05.png",
+      "status": "ok",
+      "cer": 0.5938,
+      "wer": 0.9286,
+      "tempo_s": 7.33,
+      "transcricao_trecho": "vinão proumatura so diluir nem problemas não apenas julgar a sua conduita por",
+      "gt_trecho": "visão preconceituosa em relação aos seus portadores são graves estigmas a serem combatidos, pois"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "resumo": {
+    "total_processadas": 5,
+    "total_sucesso": 5,
+    "total_erros": 0,
+    "media_cer": 0.2694,
+    "media_wer": 0.4895,
+    "melhor_cer": 0.0548,
+    "pior_cer": 0.4112
+  },
+  "resultados": [
+    {
+      "arquivo": "0212-004-01-01.png",
+      "status": "ok",
+      "cer": 0.0548,
+      "wer": 0.1667,
+      "tempo_s": 2.42,
+      "transcricao_trecho": "Os pensadores Adorno e Horkheimer da Escola de Frankfurt, criticam o con-",
+      "gt_trecho": "Os pensadores Adorno e Horkheimer, da Escola de Frankfurt, criaram o con-"
+    },
+    {
+      "arquivo": "0212-004-01-02.png",
+      "status": "ok",
+      "cer": 0.3608,
+      "wer": 0.6875,
+      "tempo_s": 5.74,
+      "transcricao_trecho": "da de Indústria, Cultura, segundo o que o Art. 16A da Cultura são indenizados e medidos",
+      "gt_trecho": "ceito de Indústria Cultural, segundo o qual a ##arte e a## cultura são padronizadas e massificada"
+    },
+    {
+      "arquivo": "0212-004-01-03.png",
+      "status": "ok",
+      "cer": 0.4112,
+      "wer": 0.7143,
+      "tempo_s": 5.41,
+      "transcricao_trecho": "Príncipálmente, como uma ferramenta morais para a inclusão de certas Minorias, em Brásil.",
+      "gt_trecho": "principalmente, como uma ferramenta amicada ##para o## --no-- acúmulo de capital. Hodiernamente, no Brasil,"
+    },
+    {
+      "arquivo": "0212-004-01-04.png",
+      "status": "ok",
+      "cer": 0.4,
+      "wer": 0.5714,
+      "tempo_s": 3.91,
+      "transcricao_trecho": "Notas-se um elevado custo dos negocios dos cinemas, como forma dessas instituiceis",
+      "gt_trecho": "nota-se um elevado custo dos ingressos dos cinemas --xxx-- como reflexo desse fato sociológica."
+    },
+    {
+      "arquivo": "0212-004-01-05.png",
+      "status": "ok",
+      "cer": 0.12,
+      "wer": 0.3077,
+      "tempo_s": 2.07,
+      "transcricao_trecho": "Dessa modo, a democratização do acesso ao Cinema no Brasil é limitada.",
+      "gt_trecho": "Deste modo, a democratização do acesso ao cinema no Brasil é limitada, pois"
+    }
+  ]
+}
